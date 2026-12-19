@@ -1,46 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F5F0">
+  <meta name="description" content="Portafolio de Emmanuel Silva. Proyectos de desarrollo web, datos e inteligencia artificial durante mi formación en Riwi y la Universidad Nacional de Colombia.">
+  <title>Emmanuel Silva · Portafolio de desarrollo</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body style = "background-color:rgb(117, 114, 114); color: white; font-family: Times new Roman">
-    <h1>Emmanuel Silva</h1>
-        <section>
-        <H2>
-                <h2>Información Personal</h2>
-                <ul> 
-                <li>Nombre: Emmanuel Silva</li>
-                <li>Edad: 18 años</li>
-                <li>Fecha de nacimiento: 26 de Febrero del 2008</li>
-                <li>Número de Teléfono: +57 310 340 8197</li>
-                <li>Correo Electrónico: emasilva2602@outlook.com</li>
-                <li>Github: <a href = "https://github.com/emsilva-commits">https://github.com/emsilva-commits</a></li>
-                </ul>
-                <img src = https://thumbs.dreamstime.com/b/mono-de-un-traje-formal-negocios-generado-por-ai-270739646.jpg alt = "Foto de perfil" width = "250px" height = "250px">
-        </H2>
-    <section>    
-        <h2>
-            Formación Académica
-        </h2>
-        <p>Egresado del colegio Parroquial San Buenaventura del año 2024, estudiante activo de la Universidad Nacional de Colombia y riwi en desarrollo de software.</p>
+<body id="inicio">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="shell mast">
+    <a class="brand" href="#inicio"><b aria-hidden="true">es.</b> Emmanuel Silva</a>
+    <nav aria-label="Principal"><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+  </header>
+  <main id="contenido" class="shell">
+    <section class="hero" aria-labelledby="nombre">
+      <div>
+        <p class="eyebrow"><span class="dash"></span>Desarrollador en formación</p>
+        <h1 id="nombre">Emmanuel<br><em>Silva.</em></h1>
+        <p class="intro">Estudio en la Universidad Nacional de Colombia y me formo como coder en Riwi. Disfruto convertir ideas de equipo en proyectos que se pueden probar.</p>
+        <div class="actions"><a class="button" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a><a class="underline" href="https://github.com/Crossoby">GitHub ↗</a></div>
+      </div>
+      <a class="feature" href="#perplexity" aria-label="Explorar mi trabajo en Perplexity Bank">
+        <div class="art" aria-hidden="true"><div class="orbit"></div>
+          <div class="bankcard"><span class="chip"></span><strong>Perplexity<br><i>Bank</i></strong><div class="cardfoot"><span>•••• &nbsp; ••••</span><span class="rings"></span></div></div>
+        </div>
+        <div class="caption"><div><small>Proyecto destacado</small><strong>Perplexity Bank</strong></div><span class="circle" aria-hidden="true">↘</span></div>
+      </a>
     </section>
-    <section>
-        <h2>Pasatiempos</h2>
-        <ul> 
-            <li>Programación</li>
-            <li>Tocar el ukelele</li>
-            <li>Jugar voleibol</li>
-            <li>Ver series</li>
-        </ul>
+    <section id="proyectos" class="section">
+      <p class="eyebrow">Desarrollo web, datos e IA</p>
+      <h2>Mis proyectos<span>.</span></h2>
+      <article id="perplexity" class="lead-project"><div><p class="eyebrow">Proyecto en equipo · Riwi</p><h3>Perplexity Bank</h3><p>Prototipo académico de banca en línea. Implementé simuladores de crédito y CDT, gráficas de ingresos y gastos con filtros y la vista de movimientos recientes. También ajusté la navegación móvil.</p></div><a class="underline" href="https://github.com/PerplexityRiwi/PerplexityBank/pulls?q=is%3Apr+author%3ACrossoby">Mis aportes ↗</a><a class="underline" href="https://github.com/PerplexityRiwi/PerplexityBank">Repositorio ↗</a></article>
+      <div class="grid">
+        <article class="project">
+          <p class="eyebrow">Frontend</p>
+          <h3><a href="https://github.com/Crossoby/valhalla-landing-emmanuel-silva">Valhalla <span aria-hidden="true">↗</span></a></h3>
+          <p>Diseñé una página para comparar planes de auditoría de software. El menú móvil y las preguntas frecuentes se abren con el teclado gracias a los controles nativos de HTML.</p>
+          <footer>HTML · CSS · Tailwind · <a href="https://crossoby.github.io/valhalla-landing-emmanuel-silva/">Ver sitio</a></footer>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Inteligencia artificial</p>
+          <h3><a href="https://github.com/Crossoby/alamo-answers-human-handoff">Asistente Álamo <span aria-hidden="true">↗</span></a></h3>
+          <p>Construí un asistente para consultar pedidos de demostración. Cita las fuentes de cada respuesta y ofrece atención humana cuando la información disponible no alcanza.</p>
+          <footer>OpenRouter · Supabase · <a href="https://github.com/Crossoby/IA-Trayecto-2">Pruebas</a></footer>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Estructuras de datos</p>
+          <h3><a href="https://github.com/Crossoby/patitas-motor">Patitas <span aria-hidden="true">↗</span></a></h3>
+          <p>Modelé la recepción de una clínica veterinaria en la terminal. Las colas ordenan los turnos y una pila permite deshacer correcciones en los registros.</p>
+          <footer>JavaScript · Node.js</footer>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Analítica</p>
+          <h3><a href="https://github.com/Crossoby/cafe-origen-analitica">Café Origen <span aria-hidden="true">↗</span></a></h3>
+          <p>Convertí un historial de ventas en un reporte que compara ciudades, identifica clientes recurrentes y encuentra los siete días consecutivos de mayores ingresos.</p>
+          <footer>JavaScript · Node.js</footer>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Frontend</p>
+          <h3><a href="https://github.com/Crossoby/rueda-libre">Rueda Libre <span aria-hidden="true">↗</span></a></h3>
+          <p>Construí un sitio de alquiler de bicicletas en Medellín. Conecté la consulta de rutas y tarifas con un formulario de reserva que valida los datos en el navegador.</p>
+          <footer>Bootstrap · JavaScript</footer>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Trabajo en equipo</p>
+          <h3><a href="https://github.com/Diddier10/animalia-gitflow">Animalia <span aria-hidden="true">↗</span></a></h3>
+          <p>Desarrollé el módulo de anfibios y trabajé en los estilos globales y las animaciones de las tarjetas mediante ramas y pull requests.</p>
+          <footer>CSS · Git</footer>
+        </article>
+      </div>
+      <details class="archive"><summary>Más proyectos y ejercicios</summary><ul>
+        <li><a href="https://github.com/Crossoby/parche-dev">Parche Dev ↗</a><p>Agenda, ponentes e inscripción a un encuentro de desarrolladores con HTML semántico.</p></li>
+        <li><a href="https://github.com/Crossoby/riwi-asistencia">Riwi Asistencia ↗</a><p>Indicadores de puntualidad y ausencias a partir de 360 registros simulados.</p></li>
+        <li><a href="https://github.com/Crossoby/reto-dom">Retos del DOM ↗</a><p>Ejercicios de interacción que incluyen una lista de compras, un semáforo y una calculadora de IMC.</p></li>
+        <li><a href="https://github.com/Crossoby/Simulacro">Kora Estudio ↗</a><p>Maquetación en HTML y CSS para un estudio de arquitectura interior.</p></li>
+        <li><a href="https://github.com/Crossoby/Simulacro-riwi">Lex & Orden ↗</a><p>Práctica de diseño con Tailwind para una página de servicios jurídicos.</p></li>
+        <li><a href="https://github.com/Crossoby/IA-Trayecto-1">IA · Trayecto 1 ↗</a><p>Comparación de soluciones en Python y evaluación de respuestas de asistentes de IA.</p></li>
+        <li><a href="https://github.com/Crossoby/Algoritimia">Algoritmia ↗</a><p>Resolución de problemas con pseudocódigo, condiciones y diagramas de flujo.</p></li>
+        <li><a href="https://github.com/Crossoby/guia-html-css-tailwind">Guía de HTML, CSS y Tailwind ↗</a><p>Apuntes de consulta con ejemplos de maquetación y estilos.</p></li>
+        <li><a href="https://github.com/Crossoby/Semana_onboarding">Primeros ejercicios ↗</a><p>Prácticas de Python y organización de archivos durante el ingreso a Riwi.</p></li>
+      </ul></details>
     </section>
-    <section>    
-        <h2>
-            Proyectos
-        </h2>
-        <h3>ParcheDev</h3>
-            <a href="https://crossoby.github.io/parche-dev/" target="_blank">Visitar proyecto</a>
+    <section id="sobre-mi" class="section bio">
+      <div><p class="eyebrow">Perfil</p><h2>Sobre mí<span>.</span></h2></div>
+      <div><p>Tengo 18 años y me gusta el mundo digital. Soy sociable y carismático. En un equipo disfruto escuchar cómo resolverían un problema los demás y aportar una idea que todavía no hayamos probado.</p><p>Aprendo rápido cuando puedo experimentar. Fuera del código, me gusta tocar el ukelele, jugar voleibol y ver series.</p>
+      <h3>Formación</h3><ul><li>Universidad Nacional de Colombia · Estudiante</li><li>Riwi · Coder en formación</li><li>Colegio Parroquial San Buenaventura · Egresado en 2024</li></ul></div>
     </section>
+    <section id="contacto" class="contact"><div><p class="eyebrow">Contacto</p><h2>Hablemos.</h2></div>
+      <address><a href="mailto:emasilva2602@outlook.com">emasilva2602@outlook.com ↗</a><a href="tel:+573103408197">+57 310 340 8197</a><a href="https://github.com/Crossoby">GitHub · @Crossoby ↗</a></address>
+    </section>
+  </main>
+  <footer class="shell end"><span>Emmanuel Silva</span><a href="#inicio">Volver arriba ↑</a></footer>
 </body>
 </html>
